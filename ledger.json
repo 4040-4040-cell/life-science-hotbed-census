@@ -650,7 +650,251 @@
    "ACHV"
   ]
  },
- "pending_orders": [],
+ "pending_orders": [
+  {
+   "side": "buy",
+   "ticker": "ACAD",
+   "dollars": 24.18,
+   "reason": "monthly rescore, decided at the 2026-12-01 close",
+   "created": "2026-12-01"
+  },
+  {
+   "side": "buy",
+   "ticker": "ANRO",
+   "dollars": 164.16,
+   "reason": "monthly rescore, decided at the 2026-12-01 close",
+   "created": "2026-12-01"
+  },
+  {
+   "side": "sell",
+   "ticker": "AVBP",
+   "reason": "monthly rescore, decided at the 2026-12-01 close",
+   "created": "2026-12-01"
+  },
+  {
+   "side": "buy",
+   "ticker": "BCRX",
+   "dollars": 16.66,
+   "reason": "monthly rescore, decided at the 2026-12-01 close",
+   "created": "2026-12-01"
+  },
+  {
+   "side": "sell",
+   "ticker": "CYTK",
+   "reason": "monthly rescore, decided at the 2026-12-01 close",
+   "created": "2026-12-01"
+  },
+  {
+   "side": "buy",
+   "ticker": "DBVT",
+   "dollars": 35.13,
+   "reason": "monthly rescore, decided at the 2026-12-01 close",
+   "created": "2026-12-01"
+  },
+  {
+   "side": "sell",
+   "ticker": "DNTH",
+   "reason": "monthly rescore, decided at the 2026-12-01 close",
+   "created": "2026-12-01"
+  },
+  {
+   "side": "buy",
+   "ticker": "ELVN",
+   "dollars": 164.16,
+   "reason": "monthly rescore, decided at the 2026-12-01 close",
+   "created": "2026-12-01"
+  },
+  {
+   "side": "buy",
+   "ticker": "GPCR",
+   "dollars": 12.74,
+   "reason": "monthly rescore, decided at the 2026-12-01 close",
+   "created": "2026-12-01"
+  },
+  {
+   "side": "buy",
+   "ticker": "IDYA",
+   "dollars": 24.8,
+   "reason": "monthly rescore, decided at the 2026-12-01 close",
+   "created": "2026-12-01"
+  },
+  {
+   "side": "buy",
+   "ticker": "IMCR",
+   "dollars": 8.6,
+   "reason": "monthly rescore, decided at the 2026-12-01 close",
+   "created": "2026-12-01"
+  },
+  {
+   "side": "sell",
+   "ticker": "IRON",
+   "shares": 0.06655515065309316,
+   "reason": "monthly rescore, decided at the 2026-12-01 close",
+   "created": "2026-12-01"
+  },
+  {
+   "side": "buy",
+   "ticker": "JBIO",
+   "dollars": 164.16,
+   "reason": "monthly rescore, decided at the 2026-12-01 close",
+   "created": "2026-12-01"
+  },
+  {
+   "side": "sell",
+   "ticker": "KRYS",
+   "reason": "monthly rescore, decided at the 2026-12-01 close",
+   "created": "2026-12-01"
+  },
+  {
+   "side": "buy",
+   "ticker": "LBRX",
+   "dollars": 14.28,
+   "reason": "monthly rescore, decided at the 2026-12-01 close",
+   "created": "2026-12-01"
+  },
+  {
+   "side": "sell",
+   "ticker": "MDGL",
+   "reason": "monthly rescore, decided at the 2026-12-01 close",
+   "created": "2026-12-01"
+  },
+  {
+   "side": "sell",
+   "ticker": "MIRM",
+   "reason": "monthly rescore, decided at the 2026-12-01 close",
+   "created": "2026-12-01"
+  },
+  {
+   "side": "buy",
+   "ticker": "MLTX",
+   "dollars": 164.16,
+   "reason": "monthly rescore, decided at the 2026-12-01 close",
+   "created": "2026-12-01"
+  },
+  {
+   "side": "buy",
+   "ticker": "MLYS",
+   "dollars": 10.98,
+   "reason": "monthly rescore, decided at the 2026-12-01 close",
+   "created": "2026-12-01"
+  },
+  {
+   "side": "sell",
+   "ticker": "NAMS",
+   "shares": 0.8461501216203353,
+   "reason": "monthly rescore, decided at the 2026-12-01 close",
+   "created": "2026-12-01"
+  },
+  {
+   "side": "buy",
+   "ticker": "NKTR",
+   "dollars": 26.52,
+   "reason": "monthly rescore, decided at the 2026-12-01 close",
+   "created": "2026-12-01"
+  },
+  {
+   "side": "buy",
+   "ticker": "NRIX",
+   "dollars": 164.16,
+   "reason": "monthly rescore, decided at the 2026-12-01 close",
+   "created": "2026-12-01"
+  },
+  {
+   "side": "buy",
+   "ticker": "OCUL",
+   "dollars": 16.76,
+   "reason": "monthly rescore, decided at the 2026-12-01 close",
+   "created": "2026-12-01"
+  },
+  {
+   "side": "buy",
+   "ticker": "PHVS",
+   "dollars": 7.83,
+   "reason": "monthly rescore, decided at the 2026-12-01 close",
+   "created": "2026-12-01"
+  },
+  {
+   "side": "sell",
+   "ticker": "RAPP",
+   "reason": "monthly rescore, decided at the 2026-12-01 close",
+   "created": "2026-12-01"
+  },
+  {
+   "side": "sell",
+   "ticker": "RYTM",
+   "reason": "monthly rescore, decided at the 2026-12-01 close",
+   "created": "2026-12-01"
+  },
+  {
+   "side": "buy",
+   "ticker": "STOK",
+   "dollars": 164.16,
+   "reason": "monthly rescore, decided at the 2026-12-01 close",
+   "created": "2026-12-01"
+  },
+  {
+   "side": "buy",
+   "ticker": "TARS",
+   "dollars": 164.16,
+   "reason": "monthly rescore, decided at the 2026-12-01 close",
+   "created": "2026-12-01"
+  },
+  {
+   "side": "buy",
+   "ticker": "TRVI",
+   "dollars": 164.16,
+   "reason": "monthly rescore, decided at the 2026-12-01 close",
+   "created": "2026-12-01"
+  },
+  {
+   "side": "buy",
+   "ticker": "TSHA",
+   "dollars": 11.1,
+   "reason": "monthly rescore, decided at the 2026-12-01 close",
+   "created": "2026-12-01"
+  },
+  {
+   "side": "sell",
+   "ticker": "TYRA",
+   "reason": "monthly rescore, decided at the 2026-12-01 close",
+   "created": "2026-12-01"
+  },
+  {
+   "side": "buy",
+   "ticker": "URGN",
+   "dollars": 6.22,
+   "reason": "monthly rescore, decided at the 2026-12-01 close",
+   "created": "2026-12-01"
+  },
+  {
+   "side": "sell",
+   "ticker": "VERA",
+   "shares": 0.8190040863919659,
+   "reason": "monthly rescore, decided at the 2026-12-01 close",
+   "created": "2026-12-01"
+  },
+  {
+   "side": "sell",
+   "ticker": "VRDN",
+   "shares": 0.6537296328465704,
+   "reason": "monthly rescore, decided at the 2026-12-01 close",
+   "created": "2026-12-01"
+  },
+  {
+   "side": "buy",
+   "ticker": "XENE",
+   "dollars": 13.17,
+   "reason": "monthly rescore, decided at the 2026-12-01 close",
+   "created": "2026-12-01"
+  },
+  {
+   "side": "buy",
+   "ticker": "ZLAB",
+   "dollars": 20.88,
+   "reason": "monthly rescore, decided at the 2026-12-01 close",
+   "created": "2026-12-01"
+  }
+ ],
  "trades": [
   {
    "date": "2026-11-16",
@@ -2195,49 +2439,51 @@
   "rules": "Shadow, not traded. Top quarter of candidates by holders x size x stage, rescored monthly at current value; hold XBI instead when the candidate basket trails XBI by 8+ points over 21 trading days (back when the gap is above zero); half in cash when XBI closes below its 200-day average; signals act at the next close; switches cost 0.5%, rebalances 0.2% of turnover, cash earns 4% a year. Pre-registered in loss_control_prereg.md (830f672).",
   "state": {
    "hold": {
-    "BCRX": 20.71863008187668,
-    "NRIX": 10.478872648335456,
-    "OCUL": 25.68282763893199,
-    "TARS": 1.9617919942803919,
-    "IMCR": 5.3446604608719275,
-    "ACAD": 8.267476920727436,
-    "NKTR": 4.235834086442955,
-    "URGN": 5.4930175839850985,
-    "ZLAB": 6.576642271409513,
-    "COGT": 5.625138269314185,
-    "IRON": 2.015325683639917,
-    "GPCR": 8.3119975288089,
-    "ELVN": 3.2413648490126263,
-    "XENE": 3.931579065460552,
-    "AMLX": 5.552294752157598,
-    "MBX": 2.905756666227057,
-    "PHVS": 4.758131754315082,
-    "RLAY": 8.937683503762667,
-    "TRVI": 11.614280971405664,
-    "DYN": 9.242742162274327,
-    "TSHA": 38.018175889157945,
-    "LBRX": 3.590458109094702,
-    "STOK": 5.79623710514387,
-    "DBVT": 15.029580731254262,
-    "IDYA": 5.084117065546154,
-    "MLYS": 10.623110399861064,
-    "NAMS": 7.931849645939427,
-    "VERA": 5.723166262883992,
-    "VRDN": 5.17965752046917,
-    "ANRO": 5.691511582226447,
-    "CLDX": 5.398873526057407
+    "BCRX": 21.173367047886675,
+    "NRIX": 10.665103401898476,
+    "OCUL": 26.26480688527236,
+    "TARS": 1.96083676511319,
+    "IMCR": 5.179096975742065,
+    "ACAD": 8.902573666002944,
+    "NKTR": 4.639038825957597,
+    "URGN": 5.242528484547909,
+    "ZLAB": 6.919038248938067,
+    "IRON": 1.786338659126916,
+    "GPCR": 8.274649191128127,
+    "ELVN": 3.1828132137900393,
+    "XENE": 3.9250752296949774,
+    "AMLX": 4.988245213171413,
+    "MBX": 2.60831333198604,
+    "PHVS": 4.587971770515421,
+    "RLAY": 8.261699818372056,
+    "TRVI": 10.467732023674312,
+    "DYN": 8.57945750369406,
+    "JBIO": 8.375292729677014,
+    "TSHA": 37.44132045347337,
+    "LBRX": 3.6109618221202084,
+    "STOK": 4.188753914789536,
+    "DBVT": 17.558401942149928,
+    "IDYA": 5.499193941603901,
+    "MLTX": 11.129781132690958,
+    "MLYS": 10.453913235524247,
+    "NAMS": 6.466998183674657,
+    "VERA": 4.46509121844354,
+    "VRDN": 4.125469797295971,
+    "ANRO": 5.077806525110367,
+    "CLDX": 5.103989220695854,
+    "VOR": 7.654750387539504
    },
    "pocket_sh": 0.0,
    "alt_xbi_sh": 0.0,
-   "cash": 4.549639316182856e-13,
+   "cash": 4.550361481153679e-13,
    "rs_on": false,
-   "last": "2026-11-30",
-   "month": "2026-11",
+   "last": "2026-12-01",
+   "month": "2026-12",
    "pending": null,
    "signal": {
-    "date": "2026-11-30",
-    "pool_minus_xbi_21d": 0.0064,
-    "xbi_vs_200d": 0.1112
+    "date": "2026-12-01",
+    "pool_minus_xbi_21d": 0.0266,
+    "xbi_vs_200d": 0.1105
    },
    "e": 1.0,
    "alt": "cash"
@@ -2247,68 +2493,68 @@
   "shares": 34.240505861015876
  },
  "last_marks": {
-  "URGN": 29.85,
-  "ZLAB": 23.75,
-  "IMCR": 30.13,
-  "MIRM": 108.08,
-  "CYTK": 61.56,
-  "MDGL": 433.86,
-  "DBVT": 9.12,
-  "VERA": 34.92,
-  "RYTM": 117.8,
-  "ACAD": 18.06,
-  "VOR": 21.34,
-  "GPCR": 19.21,
-  "IRON": 89.37,
-  "RLAY": 18.99,
-  "DYN": 18.34,
-  "VRDN": 37.52,
-  "MLYS": 15.85,
-  "NAMS": 24.55,
-  "CLDX": 31.365,
-  "IDYA": 29.48,
-  "PHVS": 34.77,
-  "DNTH": 99.88,
-  "BCRX": 7.54,
-  "XENE": 40.82,
-  "MBX": 60.14,
-  "TSHA": 4.19,
-  "LBRX": 40.88,
-  "AMLX": 30.88,
-  "TYRA": 23.43,
-  "KRYS": 349.03,
-  "OCUL": 6.15,
-  "AVBP": 13.22,
-  "RAPP": 26.67,
-  "NKTR": 33.41
+  "URGN": 30.21,
+  "ZLAB": 22.89,
+  "IMCR": 30.58,
+  "MIRM": 108.75,
+  "CYTK": 61.42,
+  "MDGL": 425.2,
+  "DBVT": 9.02,
+  "VERA": 35.47,
+  "RYTM": 119.06,
+  "ACAD": 17.79,
+  "VOR": 20.69,
+  "GPCR": 19.14,
+  "IRON": 88.66,
+  "RLAY": 19.17,
+  "DYN": 18.46,
+  "VRDN": 38.39,
+  "MLYS": 15.15,
+  "NAMS": 24.49,
+  "CLDX": 31.03,
+  "IDYA": 28.8,
+  "PHVS": 34.52,
+  "DNTH": 98.33,
+  "BCRX": 7.48,
+  "XENE": 40.35,
+  "MBX": 60.72,
+  "TSHA": 4.23,
+  "LBRX": 43.86,
+  "AMLX": 31.75,
+  "TYRA": 22.41,
+  "KRYS": 344.69,
+  "OCUL": 6.03,
+  "AVBP": 13.66,
+  "RAPP": 27.13,
+  "NKTR": 34.14
  },
  "last_movers": {
   "down": [
    [
-    "DBVT",
-    -0.12476007677543188
+    "MLYS",
+    -0.04416403785488954
    ],
    [
-    "VRDN",
-    -0.03348789283874287
+    "TYRA",
+    -0.04353393085787449
    ],
    [
-    "AMLX",
-    -0.021546261089987362
+    "ZLAB",
+    -0.03621052631578947
    ]
   ],
   "up": [
    [
-    "GPCR",
-    0.05607476635514019
+    "LBRX",
+    0.07289628180039132
    ],
    [
-    "OCUL",
-    0.047700170357751315
+    "AVBP",
+    0.033282904689863724
    ],
    [
-    "TYRA",
-    0.04458314757021853
+    "AMLX",
+    0.02817357512953378
    ]
   ]
  },
@@ -2355,9 +2601,9 @@
  },
  "live": {
   "since": "2026-11-27",
-  "month": "2026-11",
+  "month": "2026-12",
   "rs_on": false,
-  "last_decided": "2026-11-30",
+  "last_decided": "2026-12-01",
   "decisions": [
    {
     "date": "2026-11-27",
@@ -2382,14 +2628,207 @@
      "xbi_vs_200d": 0.1112
     },
     "orders": []
+   },
+   {
+    "date": "2026-12-01",
+    "call": "REBALANCE",
+    "target_stocks": 1.0,
+    "alt": "cash",
+    "signal": {
+     "date": "2026-12-01",
+     "pool_minus_xbi_21d": 0.0266,
+     "xbi_vs_200d": 0.1105
+    },
+    "orders": [
+     {
+      "side": "buy",
+      "ticker": "ACAD",
+      "dollars": 24.18
+     },
+     {
+      "side": "buy",
+      "ticker": "ANRO",
+      "dollars": 164.16
+     },
+     {
+      "side": "sell",
+      "ticker": "AVBP",
+      "dollars_est": 173.6
+     },
+     {
+      "side": "buy",
+      "ticker": "BCRX",
+      "dollars": 16.66
+     },
+     {
+      "side": "sell",
+      "ticker": "CYTK",
+      "dollars_est": 169.71
+     },
+     {
+      "side": "buy",
+      "ticker": "DBVT",
+      "dollars": 35.13
+     },
+     {
+      "side": "sell",
+      "ticker": "DNTH",
+      "dollars_est": 161.32
+     },
+     {
+      "side": "buy",
+      "ticker": "ELVN",
+      "dollars": 164.16
+     },
+     {
+      "side": "buy",
+      "ticker": "GPCR",
+      "dollars": 12.74
+     },
+     {
+      "side": "buy",
+      "ticker": "IDYA",
+      "dollars": 24.8
+     },
+     {
+      "side": "buy",
+      "ticker": "IMCR",
+      "dollars": 8.6
+     },
+     {
+      "side": "sell",
+      "ticker": "IRON",
+      "dollars_est": 5.9
+     },
+     {
+      "side": "buy",
+      "ticker": "JBIO",
+      "dollars": 164.16
+     },
+     {
+      "side": "sell",
+      "ticker": "KRYS",
+      "dollars_est": 169.99
+     },
+     {
+      "side": "buy",
+      "ticker": "LBRX",
+      "dollars": 14.28
+     },
+     {
+      "side": "sell",
+      "ticker": "MDGL",
+      "dollars_est": 147.34
+     },
+     {
+      "side": "sell",
+      "ticker": "MIRM",
+      "dollars_est": 174.46
+     },
+     {
+      "side": "buy",
+      "ticker": "MLTX",
+      "dollars": 164.16
+     },
+     {
+      "side": "buy",
+      "ticker": "MLYS",
+      "dollars": 10.98
+     },
+     {
+      "side": "sell",
+      "ticker": "NAMS",
+      "dollars_est": 20.72
+     },
+     {
+      "side": "buy",
+      "ticker": "NKTR",
+      "dollars": 26.52
+     },
+     {
+      "side": "buy",
+      "ticker": "NRIX",
+      "dollars": 164.16
+     },
+     {
+      "side": "buy",
+      "ticker": "OCUL",
+      "dollars": 16.76
+     },
+     {
+      "side": "buy",
+      "ticker": "PHVS",
+      "dollars": 7.83
+     },
+     {
+      "side": "sell",
+      "ticker": "RAPP",
+      "dollars_est": 160.59
+     },
+     {
+      "side": "sell",
+      "ticker": "RYTM",
+      "dollars_est": 162.74
+     },
+     {
+      "side": "buy",
+      "ticker": "STOK",
+      "dollars": 164.16
+     },
+     {
+      "side": "buy",
+      "ticker": "TARS",
+      "dollars": 164.16
+     },
+     {
+      "side": "buy",
+      "ticker": "TRVI",
+      "dollars": 164.16
+     },
+     {
+      "side": "buy",
+      "ticker": "TSHA",
+      "dollars": 11.1
+     },
+     {
+      "side": "sell",
+      "ticker": "TYRA",
+      "dollars_est": 166.78
+     },
+     {
+      "side": "buy",
+      "ticker": "URGN",
+      "dollars": 6.22
+     },
+     {
+      "side": "sell",
+      "ticker": "VERA",
+      "dollars_est": 29.05
+     },
+     {
+      "side": "sell",
+      "ticker": "VRDN",
+      "dollars_est": 25.1
+     },
+     {
+      "side": "buy",
+      "ticker": "XENE",
+      "dollars": 13.17
+     },
+     {
+      "side": "buy",
+      "ticker": "ZLAB",
+      "dollars": 20.88
+     }
+    ]
    }
   ],
   "rebalance_due": false,
   "rules": null,
   "signal": {
-   "date": "2026-11-30",
-   "pool_minus_xbi_21d": 0.0064,
-   "xbi_vs_200d": 0.1112
+   "date": "2026-12-01",
+   "pool_minus_xbi_21d": 0.0266,
+   "xbi_vs_200d": 0.1105
   }
  },
  "rules_v1_frozen_2026_11_15": {
