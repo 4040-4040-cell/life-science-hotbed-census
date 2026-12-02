@@ -13,76 +13,48 @@
   "changed": "2026-11-28, owner's instruction to run an active daily strategy; the frozen Nov 15 rules continue as a comparison line"
  },
  "start_capital": 5000.0,
- "cash": 1.5916157281026244e-12,
+ "cash": 6.3163094187870605,
  "slippage_bps": 10,
  "inception": "2026-11-16",
  "positions": {
   "URGN": {
-   "shares": 5.2281819081065475,
-   "cost": 147.05882352941177,
+   "shares": 5.411750186209537,
+   "cost": 153.27882352941177,
    "entry_date": "2026-11-16",
    "entry_px": 28.1281,
    "cik": 1668243
   },
   "ZLAB": {
-   "shares": 6.259561636889391,
-   "cost": 147.05882352941177,
+   "shares": 7.140809666426394,
+   "cost": 167.93882352941176,
    "entry_date": "2026-11-16",
    "entry_px": 23.4935,
    "cik": 1704292
   },
   "IMCR": {
-   "shares": 5.08697754909259,
-   "cost": 147.05882352941177,
+   "shares": 5.356385156223622,
+   "cost": 155.65882352941176,
    "entry_date": "2026-11-16",
    "entry_px": 28.9089,
    "cik": 1671927
   },
-  "MIRM": {
-   "shares": 1.6041920901702773,
-   "cost": 147.05882352941177,
-   "entry_date": "2026-11-16",
-   "entry_px": 91.6716,
-   "cik": 1759425
-  },
-  "CYTK": {
-   "shares": 2.7630602147412824,
-   "cost": 147.05882352941177,
-   "entry_date": "2026-11-16",
-   "entry_px": 53.2232,
-   "cik": 1061983
-  },
-  "MDGL": {
-   "shares": 0.34652304844276344,
-   "cost": 147.05882352941177,
-   "entry_date": "2026-11-16",
-   "entry_px": 424.384,
-   "cik": 1157601
-  },
   "DBVT": {
-   "shares": 14.304957314293477,
-   "cost": 147.05882352941177,
+   "shares": 18.08266507477842,
+   "cost": 182.18882352941176,
    "entry_date": "2026-11-16",
    "entry_px": 10.2803,
    "cik": 1613780
   },
   "VERA": {
-   "shares": 5.447234394430626,
-   "cost": 147.05882352941177,
+   "shares": 4.62823030803866,
+   "cost": 124.94819477921047,
    "entry_date": "2026-11-16",
    "entry_px": 26.997,
    "cik": 1831828
   },
-  "RYTM": {
-   "shares": 1.366876736302512,
-   "cost": 147.05882352941177,
-   "entry_date": "2026-11-16",
-   "entry_px": 107.5875,
-   "cik": 1649904
-  },
   "ACAD": {
-   "shares": 7.8688758231276905,
-   "cost": 147.05882352941177,
+   "shares": 9.23980908963417,
+   "cost": 171.23882352941177,
    "entry_date": "2026-11-16",
    "entry_px": 18.6887,
    "cik": 1070494
@@ -95,15 +67,15 @@
    "cik": 1817229
   },
   "GPCR": {
-   "shares": 7.911249952492946,
-   "cost": 147.05882352941177,
+   "shares": 8.548250589493582,
+   "cost": 159.79882352941178,
    "entry_date": "2026-11-16",
    "entry_px": 18.5886,
    "cik": 1888886
   },
   "IRON": {
-   "shares": 1.918160485935422,
-   "cost": 147.05882352941177,
+   "shares": 1.8516053352823287,
+   "cost": 141.95626708190284,
    "entry_date": "2026-11-16",
    "entry_px": 76.6666,
    "cik": 1816736
@@ -123,22 +95,22 @@
    "cik": 1818794
   },
   "VRDN": {
-   "shares": 4.929929920060201,
-   "cost": 147.05882352941177,
+   "shares": 4.276200287213631,
+   "cost": 127.55819932752514,
    "entry_date": "2026-11-16",
    "entry_px": 29.8298,
    "cik": 1590750
   },
   "MLYS": {
-   "shares": 10.110936794067033,
-   "cost": 147.05882352941177,
+   "shares": 10.82090643607551,
+   "cost": 158.03882352941176,
    "entry_date": "2026-11-16",
    "entry_px": 14.5445,
    "cik": 1933414
   },
   "NAMS": {
-   "shares": 7.549430196186741,
-   "cost": 147.05882352941177,
+   "shares": 6.703280074566406,
+   "cost": 130.57627608131332,
    "entry_date": "2026-11-16",
    "entry_px": 19.4795,
    "cik": 1936258
@@ -151,36 +123,29 @@
    "cik": 744218
   },
   "IDYA": {
-   "shares": 4.838995771337088,
-   "cost": 147.05882352941177,
+   "shares": 5.667321574587666,
+   "cost": 171.85882352941178,
    "entry_date": "2026-11-16",
    "entry_px": 30.3904,
    "cik": 1676725
   },
   "PHVS": {
-   "shares": 4.528727238526326,
-   "cost": 147.05882352941177,
+   "shares": 4.751771944034675,
+   "cost": 154.88882352941178,
    "entry_date": "2026-11-16",
    "entry_px": 32.4724,
    "cik": 1830487
   },
-  "DNTH": {
-   "shares": 1.640557360332708,
-   "cost": 147.05882352941177,
-   "entry_date": "2026-11-16",
-   "entry_px": 89.6395,
-   "cik": 1690585
-  },
   "BCRX": {
-   "shares": 19.719719680240804,
-   "cost": 147.05882352941177,
+   "shares": 21.856222458592107,
+   "cost": 163.71882352941176,
    "entry_date": "2026-11-16",
    "entry_px": 7.4574,
    "cik": 882796
   },
   "XENE": {
-   "shares": 3.7420252577125317,
-   "cost": 147.05882352941177,
+   "shares": 4.0605157722814775,
+   "cost": 160.22882352941176,
    "entry_date": "2026-11-16",
    "entry_px": 39.2993,
    "cik": 1582313
@@ -193,15 +158,15 @@
    "cik": 1776111
   },
   "TSHA": {
-   "shares": 36.185199905860586,
-   "cost": 147.05882352941177,
+   "shares": 38.705406971522194,
+   "cost": 158.15882352941176,
    "entry_date": "2026-11-16",
    "entry_px": 4.0641,
    "cik": 1806310
   },
   "LBRX": {
-   "shares": 3.417350816882856,
-   "cost": 147.05882352941177,
+   "shares": 3.740836854654608,
+   "cost": 161.33882352941177,
    "entry_date": "2026-11-16",
    "entry_px": 43.033,
    "cik": 1691082
@@ -213,47 +178,75 @@
    "entry_px": 27.8278,
    "cik": 1658551
   },
-  "TYRA": {
-   "shares": 7.4423460799287735,
-   "cost": 147.05882352941177,
-   "entry_date": "2026-11-16",
-   "entry_px": 19.7597,
-   "cik": 1863127
-  },
-  "KRYS": {
-   "shares": 0.49315848142931856,
-   "cost": 147.05882352941177,
-   "entry_date": "2026-11-16",
-   "entry_px": 298.1979,
-   "cik": 1711279
-  },
   "OCUL": {
-   "shares": 24.444577640231948,
-   "cost": 147.05882352941177,
+   "shares": 27.110701325463914,
+   "cost": 163.81882352941176,
    "entry_date": "2026-11-16",
    "entry_px": 6.016,
    "cik": 1393434
   },
-  "AVBP": {
-   "shares": 12.70864287351159,
-   "cost": 147.05882352941177,
-   "entry_date": "2026-11-16",
-   "entry_px": 11.5716,
-   "cik": 1868279
-  },
-  "RAPP": {
-   "shares": 5.91909394108759,
-   "cost": 147.05882352941177,
-   "entry_date": "2026-11-16",
-   "entry_px": 24.8448,
-   "cik": 2012593
-  },
   "NKTR": {
-   "shares": 4.031611185998737,
-   "cost": 147.05882352941177,
+   "shares": 4.796214548004697,
+   "cost": 173.57882352941178,
    "entry_date": "2026-11-16",
    "entry_px": 36.4764,
    "cik": 906709
+  },
+  "ANRO": {
+   "shares": 5.0413773131264685,
+   "cost": 164.16,
+   "entry_date": "2026-12-02",
+   "entry_px": 32.5625,
+   "cik": 1999480
+  },
+  "ELVN": {
+   "shares": 3.036963036963037,
+   "cost": 164.16,
+   "entry_date": "2026-12-02",
+   "entry_px": 54.054,
+   "cik": 1672619
+  },
+  "JBIO": {
+   "shares": 8.626828195476275,
+   "cost": 164.16,
+   "entry_date": "2026-12-02",
+   "entry_px": 19.029,
+   "cik": 1798749
+  },
+  "MLTX": {
+   "shares": 11.240301850308706,
+   "cost": 164.16,
+   "entry_date": "2026-12-02",
+   "entry_px": 14.6046,
+   "cik": 1821586
+  },
+  "NRIX": {
+   "shares": 10.78921078921079,
+   "cost": 164.16,
+   "entry_date": "2026-12-02",
+   "entry_px": 15.2152,
+   "cik": 1549595
+  },
+  "STOK": {
+   "shares": 4.304357060262572,
+   "cost": 164.16,
+   "entry_date": "2026-12-02",
+   "entry_px": 38.1381,
+   "cik": 1623526
+  },
+  "TARS": {
+   "shares": 1.9423901930120098,
+   "cost": 164.16,
+   "entry_date": "2026-12-02",
+   "entry_px": 84.5144,
+   "cik": 1819790
+  },
+  "TRVI": {
+   "shares": 10.262578472841302,
+   "cost": 164.16,
+   "entry_date": "2026-12-02",
+   "entry_px": 15.996,
+   "cik": 1563880
   }
  },
  "ciks": {
@@ -650,251 +643,7 @@
    "ACHV"
   ]
  },
- "pending_orders": [
-  {
-   "side": "buy",
-   "ticker": "ACAD",
-   "dollars": 24.18,
-   "reason": "monthly rescore, decided at the 2026-12-01 close",
-   "created": "2026-12-01"
-  },
-  {
-   "side": "buy",
-   "ticker": "ANRO",
-   "dollars": 164.16,
-   "reason": "monthly rescore, decided at the 2026-12-01 close",
-   "created": "2026-12-01"
-  },
-  {
-   "side": "sell",
-   "ticker": "AVBP",
-   "reason": "monthly rescore, decided at the 2026-12-01 close",
-   "created": "2026-12-01"
-  },
-  {
-   "side": "buy",
-   "ticker": "BCRX",
-   "dollars": 16.66,
-   "reason": "monthly rescore, decided at the 2026-12-01 close",
-   "created": "2026-12-01"
-  },
-  {
-   "side": "sell",
-   "ticker": "CYTK",
-   "reason": "monthly rescore, decided at the 2026-12-01 close",
-   "created": "2026-12-01"
-  },
-  {
-   "side": "buy",
-   "ticker": "DBVT",
-   "dollars": 35.13,
-   "reason": "monthly rescore, decided at the 2026-12-01 close",
-   "created": "2026-12-01"
-  },
-  {
-   "side": "sell",
-   "ticker": "DNTH",
-   "reason": "monthly rescore, decided at the 2026-12-01 close",
-   "created": "2026-12-01"
-  },
-  {
-   "side": "buy",
-   "ticker": "ELVN",
-   "dollars": 164.16,
-   "reason": "monthly rescore, decided at the 2026-12-01 close",
-   "created": "2026-12-01"
-  },
-  {
-   "side": "buy",
-   "ticker": "GPCR",
-   "dollars": 12.74,
-   "reason": "monthly rescore, decided at the 2026-12-01 close",
-   "created": "2026-12-01"
-  },
-  {
-   "side": "buy",
-   "ticker": "IDYA",
-   "dollars": 24.8,
-   "reason": "monthly rescore, decided at the 2026-12-01 close",
-   "created": "2026-12-01"
-  },
-  {
-   "side": "buy",
-   "ticker": "IMCR",
-   "dollars": 8.6,
-   "reason": "monthly rescore, decided at the 2026-12-01 close",
-   "created": "2026-12-01"
-  },
-  {
-   "side": "sell",
-   "ticker": "IRON",
-   "shares": 0.06655515065309316,
-   "reason": "monthly rescore, decided at the 2026-12-01 close",
-   "created": "2026-12-01"
-  },
-  {
-   "side": "buy",
-   "ticker": "JBIO",
-   "dollars": 164.16,
-   "reason": "monthly rescore, decided at the 2026-12-01 close",
-   "created": "2026-12-01"
-  },
-  {
-   "side": "sell",
-   "ticker": "KRYS",
-   "reason": "monthly rescore, decided at the 2026-12-01 close",
-   "created": "2026-12-01"
-  },
-  {
-   "side": "buy",
-   "ticker": "LBRX",
-   "dollars": 14.28,
-   "reason": "monthly rescore, decided at the 2026-12-01 close",
-   "created": "2026-12-01"
-  },
-  {
-   "side": "sell",
-   "ticker": "MDGL",
-   "reason": "monthly rescore, decided at the 2026-12-01 close",
-   "created": "2026-12-01"
-  },
-  {
-   "side": "sell",
-   "ticker": "MIRM",
-   "reason": "monthly rescore, decided at the 2026-12-01 close",
-   "created": "2026-12-01"
-  },
-  {
-   "side": "buy",
-   "ticker": "MLTX",
-   "dollars": 164.16,
-   "reason": "monthly rescore, decided at the 2026-12-01 close",
-   "created": "2026-12-01"
-  },
-  {
-   "side": "buy",
-   "ticker": "MLYS",
-   "dollars": 10.98,
-   "reason": "monthly rescore, decided at the 2026-12-01 close",
-   "created": "2026-12-01"
-  },
-  {
-   "side": "sell",
-   "ticker": "NAMS",
-   "shares": 0.8461501216203353,
-   "reason": "monthly rescore, decided at the 2026-12-01 close",
-   "created": "2026-12-01"
-  },
-  {
-   "side": "buy",
-   "ticker": "NKTR",
-   "dollars": 26.52,
-   "reason": "monthly rescore, decided at the 2026-12-01 close",
-   "created": "2026-12-01"
-  },
-  {
-   "side": "buy",
-   "ticker": "NRIX",
-   "dollars": 164.16,
-   "reason": "monthly rescore, decided at the 2026-12-01 close",
-   "created": "2026-12-01"
-  },
-  {
-   "side": "buy",
-   "ticker": "OCUL",
-   "dollars": 16.76,
-   "reason": "monthly rescore, decided at the 2026-12-01 close",
-   "created": "2026-12-01"
-  },
-  {
-   "side": "buy",
-   "ticker": "PHVS",
-   "dollars": 7.83,
-   "reason": "monthly rescore, decided at the 2026-12-01 close",
-   "created": "2026-12-01"
-  },
-  {
-   "side": "sell",
-   "ticker": "RAPP",
-   "reason": "monthly rescore, decided at the 2026-12-01 close",
-   "created": "2026-12-01"
-  },
-  {
-   "side": "sell",
-   "ticker": "RYTM",
-   "reason": "monthly rescore, decided at the 2026-12-01 close",
-   "created": "2026-12-01"
-  },
-  {
-   "side": "buy",
-   "ticker": "STOK",
-   "dollars": 164.16,
-   "reason": "monthly rescore, decided at the 2026-12-01 close",
-   "created": "2026-12-01"
-  },
-  {
-   "side": "buy",
-   "ticker": "TARS",
-   "dollars": 164.16,
-   "reason": "monthly rescore, decided at the 2026-12-01 close",
-   "created": "2026-12-01"
-  },
-  {
-   "side": "buy",
-   "ticker": "TRVI",
-   "dollars": 164.16,
-   "reason": "monthly rescore, decided at the 2026-12-01 close",
-   "created": "2026-12-01"
-  },
-  {
-   "side": "buy",
-   "ticker": "TSHA",
-   "dollars": 11.1,
-   "reason": "monthly rescore, decided at the 2026-12-01 close",
-   "created": "2026-12-01"
-  },
-  {
-   "side": "sell",
-   "ticker": "TYRA",
-   "reason": "monthly rescore, decided at the 2026-12-01 close",
-   "created": "2026-12-01"
-  },
-  {
-   "side": "buy",
-   "ticker": "URGN",
-   "dollars": 6.22,
-   "reason": "monthly rescore, decided at the 2026-12-01 close",
-   "created": "2026-12-01"
-  },
-  {
-   "side": "sell",
-   "ticker": "VERA",
-   "shares": 0.8190040863919659,
-   "reason": "monthly rescore, decided at the 2026-12-01 close",
-   "created": "2026-12-01"
-  },
-  {
-   "side": "sell",
-   "ticker": "VRDN",
-   "shares": 0.6537296328465704,
-   "reason": "monthly rescore, decided at the 2026-12-01 close",
-   "created": "2026-12-01"
-  },
-  {
-   "side": "buy",
-   "ticker": "XENE",
-   "dollars": 13.17,
-   "reason": "monthly rescore, decided at the 2026-12-01 close",
-   "created": "2026-12-01"
-  },
-  {
-   "side": "buy",
-   "ticker": "ZLAB",
-   "dollars": 20.88,
-   "reason": "monthly rescore, decided at the 2026-12-01 close",
-   "created": "2026-12-01"
-  }
- ],
+ "pending_orders": [],
  "trades": [
   {
    "date": "2026-11-16",
@@ -1201,6 +950,343 @@
    "price": 36.4764,
    "value": 147.06,
    "reason": "top quarter, Nov 8 score 14.6%"
+  },
+  {
+   "date": "2026-12-02",
+   "side": "sell",
+   "ticker": "AVBP",
+   "shares": 12.708643,
+   "price": 13.4965,
+   "value": 171.52,
+   "reason": "monthly rescore, decided at the 2026-12-01 close",
+   "pnl": 24.46
+  },
+  {
+   "date": "2026-12-02",
+   "side": "sell",
+   "ticker": "CYTK",
+   "shares": 2.76306,
+   "price": 63.3666,
+   "value": 175.09,
+   "reason": "monthly rescore, decided at the 2026-12-01 close",
+   "pnl": 28.03
+  },
+  {
+   "date": "2026-12-02",
+   "side": "sell",
+   "ticker": "DNTH",
+   "shares": 1.640557,
+   "price": 88.911,
+   "value": 145.86,
+   "reason": "monthly rescore, decided at the 2026-12-01 close",
+   "pnl": -1.2
+  },
+  {
+   "date": "2026-12-02",
+   "side": "sell",
+   "ticker": "IRON",
+   "shares": 0.066555,
+   "price": 89.4505,
+   "value": 5.95,
+   "reason": "monthly rescore, decided at the 2026-12-01 close",
+   "pnl": 0.85
+  },
+  {
+   "date": "2026-12-02",
+   "side": "sell",
+   "ticker": "KRYS",
+   "shares": 0.493158,
+   "price": 352.7469,
+   "value": 173.96,
+   "reason": "monthly rescore, decided at the 2026-12-01 close",
+   "pnl": 26.9
+  },
+  {
+   "date": "2026-12-02",
+   "side": "sell",
+   "ticker": "MDGL",
+   "shares": 0.346523,
+   "price": 446.1334,
+   "value": 154.6,
+   "reason": "monthly rescore, decided at the 2026-12-01 close",
+   "pnl": 7.54
+  },
+  {
+   "date": "2026-12-02",
+   "side": "sell",
+   "ticker": "MIRM",
+   "shares": 1.604192,
+   "price": 107.2426,
+   "value": 172.04,
+   "reason": "monthly rescore, decided at the 2026-12-01 close",
+   "pnl": 24.98
+  },
+  {
+   "date": "2026-12-02",
+   "side": "sell",
+   "ticker": "NAMS",
+   "shares": 0.84615,
+   "price": 25.3946,
+   "value": 21.49,
+   "reason": "monthly rescore, decided at the 2026-12-01 close",
+   "pnl": 5.01
+  },
+  {
+   "date": "2026-12-02",
+   "side": "sell",
+   "ticker": "RAPP",
+   "shares": 5.919094,
+   "price": 26.8531,
+   "value": 158.95,
+   "reason": "monthly rescore, decided at the 2026-12-01 close",
+   "pnl": 11.89
+  },
+  {
+   "date": "2026-12-02",
+   "side": "sell",
+   "ticker": "RYTM",
+   "shares": 1.366877,
+   "price": 119.85,
+   "value": 163.82,
+   "reason": "monthly rescore, decided at the 2026-12-01 close",
+   "pnl": 16.76
+  },
+  {
+   "date": "2026-12-02",
+   "side": "sell",
+   "ticker": "TYRA",
+   "shares": 7.442346,
+   "price": 22.967,
+   "value": 170.93,
+   "reason": "monthly rescore, decided at the 2026-12-01 close",
+   "pnl": 23.87
+  },
+  {
+   "date": "2026-12-02",
+   "side": "sell",
+   "ticker": "VERA",
+   "shares": 0.819004,
+   "price": 36.5634,
+   "value": 29.95,
+   "reason": "monthly rescore, decided at the 2026-12-01 close",
+   "pnl": 7.83
+  },
+  {
+   "date": "2026-12-02",
+   "side": "sell",
+   "ticker": "VRDN",
+   "shares": 0.65373,
+   "price": 38.7013,
+   "value": 25.3,
+   "reason": "monthly rescore, decided at the 2026-12-01 close",
+   "pnl": 5.8
+  },
+  {
+   "date": "2026-12-02",
+   "side": "buy",
+   "ticker": "ACAD",
+   "shares": 1.370933,
+   "price": 17.6376,
+   "value": 24.18,
+   "reason": "monthly rescore, decided at the 2026-12-01 close"
+  },
+  {
+   "date": "2026-12-02",
+   "side": "buy",
+   "ticker": "ANRO",
+   "shares": 5.041377,
+   "price": 32.5625,
+   "value": 164.16,
+   "reason": "monthly rescore, decided at the 2026-12-01 close"
+  },
+  {
+   "date": "2026-12-02",
+   "side": "buy",
+   "ticker": "BCRX",
+   "shares": 2.136503,
+   "price": 7.7978,
+   "value": 16.66,
+   "reason": "monthly rescore, decided at the 2026-12-01 close"
+  },
+  {
+   "date": "2026-12-02",
+   "side": "buy",
+   "ticker": "DBVT",
+   "shares": 3.777708,
+   "price": 9.2993,
+   "value": 35.13,
+   "reason": "monthly rescore, decided at the 2026-12-01 close"
+  },
+  {
+   "date": "2026-12-02",
+   "side": "buy",
+   "ticker": "ELVN",
+   "shares": 3.036963,
+   "price": 54.054,
+   "value": 164.16,
+   "reason": "monthly rescore, decided at the 2026-12-01 close"
+  },
+  {
+   "date": "2026-12-02",
+   "side": "buy",
+   "ticker": "GPCR",
+   "shares": 0.637001,
+   "price": 20.0,
+   "value": 12.74,
+   "reason": "monthly rescore, decided at the 2026-12-01 close"
+  },
+  {
+   "date": "2026-12-02",
+   "side": "buy",
+   "ticker": "IDYA",
+   "shares": 0.828326,
+   "price": 29.9399,
+   "value": 24.8,
+   "reason": "monthly rescore, decided at the 2026-12-01 close"
+  },
+  {
+   "date": "2026-12-02",
+   "side": "buy",
+   "ticker": "IMCR",
+   "shares": 0.269408,
+   "price": 31.9219,
+   "value": 8.6,
+   "reason": "monthly rescore, decided at the 2026-12-01 close"
+  },
+  {
+   "date": "2026-12-02",
+   "side": "buy",
+   "ticker": "JBIO",
+   "shares": 8.626828,
+   "price": 19.029,
+   "value": 164.16,
+   "reason": "monthly rescore, decided at the 2026-12-01 close"
+  },
+  {
+   "date": "2026-12-02",
+   "side": "buy",
+   "ticker": "LBRX",
+   "shares": 0.323486,
+   "price": 44.1441,
+   "value": 14.28,
+   "reason": "monthly rescore, decided at the 2026-12-01 close"
+  },
+  {
+   "date": "2026-12-02",
+   "side": "buy",
+   "ticker": "MLTX",
+   "shares": 11.240302,
+   "price": 14.6046,
+   "value": 164.16,
+   "reason": "monthly rescore, decided at the 2026-12-01 close"
+  },
+  {
+   "date": "2026-12-02",
+   "side": "buy",
+   "ticker": "MLYS",
+   "shares": 0.70997,
+   "price": 15.4654,
+   "value": 10.98,
+   "reason": "monthly rescore, decided at the 2026-12-01 close"
+  },
+  {
+   "date": "2026-12-02",
+   "side": "buy",
+   "ticker": "NKTR",
+   "shares": 0.764603,
+   "price": 34.6846,
+   "value": 26.52,
+   "reason": "monthly rescore, decided at the 2026-12-01 close"
+  },
+  {
+   "date": "2026-12-02",
+   "side": "buy",
+   "ticker": "NRIX",
+   "shares": 10.789211,
+   "price": 15.2152,
+   "value": 164.16,
+   "reason": "monthly rescore, decided at the 2026-12-01 close"
+  },
+  {
+   "date": "2026-12-02",
+   "side": "buy",
+   "ticker": "OCUL",
+   "shares": 2.666124,
+   "price": 6.2863,
+   "value": 16.76,
+   "reason": "monthly rescore, decided at the 2026-12-01 close"
+  },
+  {
+   "date": "2026-12-02",
+   "side": "buy",
+   "ticker": "PHVS",
+   "shares": 0.223045,
+   "price": 35.1051,
+   "value": 7.83,
+   "reason": "monthly rescore, decided at the 2026-12-01 close"
+  },
+  {
+   "date": "2026-12-02",
+   "side": "buy",
+   "ticker": "STOK",
+   "shares": 4.304357,
+   "price": 38.1381,
+   "value": 164.16,
+   "reason": "monthly rescore, decided at the 2026-12-01 close"
+  },
+  {
+   "date": "2026-12-02",
+   "side": "buy",
+   "ticker": "TARS",
+   "shares": 1.94239,
+   "price": 84.5144,
+   "value": 164.16,
+   "reason": "monthly rescore, decided at the 2026-12-01 close"
+  },
+  {
+   "date": "2026-12-02",
+   "side": "buy",
+   "ticker": "TRVI",
+   "shares": 10.262578,
+   "price": 15.996,
+   "value": 164.16,
+   "reason": "monthly rescore, decided at the 2026-12-01 close"
+  },
+  {
+   "date": "2026-12-02",
+   "side": "buy",
+   "ticker": "TSHA",
+   "shares": 2.520207,
+   "price": 4.4044,
+   "value": 11.1,
+   "reason": "monthly rescore, decided at the 2026-12-01 close"
+  },
+  {
+   "date": "2026-12-02",
+   "side": "buy",
+   "ticker": "URGN",
+   "shares": 0.183568,
+   "price": 33.8838,
+   "value": 6.22,
+   "reason": "monthly rescore, decided at the 2026-12-01 close"
+  },
+  {
+   "date": "2026-12-02",
+   "side": "buy",
+   "ticker": "XENE",
+   "shares": 0.318491,
+   "price": 41.3513,
+   "value": 13.17,
+   "reason": "monthly rescore, decided at the 2026-12-01 close"
+  },
+  {
+   "date": "2026-12-02",
+   "side": "buy",
+   "ticker": "ZLAB",
+   "shares": 0.881248,
+   "price": 23.6937,
+   "value": 20.88,
+   "reason": "monthly rescore, decided at the 2026-12-01 close"
   }
  ],
  "restricted": [
@@ -2475,15 +2561,15 @@
    },
    "pocket_sh": 0.0,
    "alt_xbi_sh": 0.0,
-   "cash": 4.550361481153679e-13,
+   "cash": 4.551083760753862e-13,
    "rs_on": false,
-   "last": "2026-12-01",
+   "last": "2026-12-02",
    "month": "2026-12",
    "pending": null,
    "signal": {
-    "date": "2026-12-01",
-    "pool_minus_xbi_21d": 0.0266,
-    "xbi_vs_200d": 0.1105
+    "date": "2026-12-02",
+    "pool_minus_xbi_21d": 0.0286,
+    "xbi_vs_200d": 0.1361
    },
    "e": 1.0,
    "alt": "cash"
@@ -2493,68 +2579,67 @@
   "shares": 34.240505861015876
  },
  "last_marks": {
-  "URGN": 30.21,
-  "ZLAB": 22.89,
-  "IMCR": 30.58,
-  "MIRM": 108.75,
-  "CYTK": 61.42,
-  "MDGL": 425.2,
-  "DBVT": 9.02,
-  "VERA": 35.47,
-  "RYTM": 119.06,
-  "ACAD": 17.79,
-  "VOR": 20.69,
-  "GPCR": 19.14,
-  "IRON": 88.66,
-  "RLAY": 19.17,
-  "DYN": 18.46,
-  "VRDN": 38.39,
-  "MLYS": 15.15,
-  "NAMS": 24.49,
-  "CLDX": 31.03,
-  "IDYA": 28.8,
-  "PHVS": 34.52,
-  "DNTH": 98.33,
-  "BCRX": 7.48,
-  "XENE": 40.35,
-  "MBX": 60.72,
-  "TSHA": 4.23,
-  "LBRX": 43.86,
-  "AMLX": 31.75,
-  "TYRA": 22.41,
-  "KRYS": 344.69,
-  "OCUL": 6.03,
-  "AVBP": 13.66,
-  "RAPP": 27.13,
-  "NKTR": 34.14
+  "URGN": 33.85,
+  "ZLAB": 23.67,
+  "IMCR": 31.89,
+  "DBVT": 9.29,
+  "VERA": 36.6,
+  "ACAD": 17.62,
+  "VOR": 21.07,
+  "GPCR": 19.98,
+  "IRON": 89.54,
+  "RLAY": 19.56,
+  "DYN": 19.21,
+  "VRDN": 38.74,
+  "MLYS": 15.45,
+  "NAMS": 25.42,
+  "CLDX": 31.37,
+  "IDYA": 29.91,
+  "PHVS": 35.07,
+  "BCRX": 7.79,
+  "XENE": 41.31,
+  "MBX": 64.11,
+  "TSHA": 4.4,
+  "LBRX": 44.1,
+  "AMLX": 33.28,
+  "OCUL": 6.28,
+  "NKTR": 34.65,
+  "ANRO": 32.53,
+  "ELVN": 54.0,
+  "JBIO": 19.01,
+  "MLTX": 14.59,
+  "NRIX": 15.2,
+  "STOK": 38.1,
+  "TARS": 84.43,
+  "TRVI": 15.98
  },
  "last_movers": {
   "down": [
    [
-    "MLYS",
-    -0.04416403785488954
+    "ACAD",
+    -0.009555930297920123
    ],
    [
-    "TYRA",
-    -0.04353393085787449
+    "JBIO",
+    0.005288207297726055
    ],
    [
-    "ZLAB",
-    -0.03621052631578947
+    "LBRX",
+    0.00547195622435015
    ]
   ],
   "up": [
    [
-    "LBRX",
-    0.07289628180039132
+    "URGN",
+    0.12048990400529624
    ],
    [
-    "AVBP",
-    0.033282904689863724
+    "ELVN",
+    0.08520900321543423
    ],
    [
-    "AMLX",
-    0.02817357512953378
+    "TRVI",
+    0.05617977528089879
    ]
   ]
  },
@@ -2603,7 +2688,7 @@
   "since": "2026-11-27",
   "month": "2026-12",
   "rs_on": false,
-  "last_decided": "2026-12-01",
+  "last_decided": "2026-12-02",
   "decisions": [
    {
     "date": "2026-11-27",
@@ -2821,14 +2906,26 @@
       "dollars": 20.88
      }
     ]
+   },
+   {
+    "date": "2026-12-02",
+    "call": "HOLD",
+    "target_stocks": 1.0,
+    "alt": "cash",
+    "signal": {
+     "date": "2026-12-02",
+     "pool_minus_xbi_21d": 0.0286,
+     "xbi_vs_200d": 0.1361
+    },
+    "orders": []
    }
   ],
   "rebalance_due": false,
   "rules": null,
   "signal": {
-   "date": "2026-12-01",
-   "pool_minus_xbi_21d": 0.0266,
-   "xbi_vs_200d": 0.1105
+   "date": "2026-12-02",
+   "pool_minus_xbi_21d": 0.0286,
+   "xbi_vs_200d": 0.1361
   }
  },
  "rules_v1_frozen_2026_11_15": {
